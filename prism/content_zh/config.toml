@@ -1,0 +1,48 @@
+[site]
+title = "崔瀚文"
+description = "北京邮电大学电信工程及管理专业本科生崔瀚文的学术主页。"
+last_updated = "2026 年 12 月 15 日"
+
+[author]
+name = "崔瀚文"
+title = "本科生"
+institution = "北京邮电大学"
+
+[social]
+location = "中国，北京"
+
+[[navigation]]
+title = "关于"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "论文"
+type = "page"
+target = "publications"
+href = "/publications/"
+
+[[navigation]]
+title = "教育"
+type = "page"
+target = "education"
+href = "/education/"
+
+[[navigation]]
+title = "实习"
+type = "page"
+target = "experience"
+href = "/experience/"
+
+[[navigation]]
+title = "荣誉"
+type = "page"
+target = "awards"
+href = "/awards/"
+
+[[navigation]]
+title = "生活"
+type = "page"
+target = "life"
+href = "/life/"

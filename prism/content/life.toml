@@ -1,0 +1,13 @@
+type = "card"
+title = "Life"
+description = "Find me on Xiaohongshu."
+
+[[items]]
+title = "Beijing Food Explorations"
+link = "https://www.xiaohongshu.com/user/profile/6019402e0000000001004383"
+image = "/xiaohongshu.svg"
+
+[[items]]
+title = "Academic Life Reflections"
+link = "https://www.xiaohongshu.com/user/profile/648464cb000000001c02b375"
+image = "/xiaohongshu.svg"

@@ -1,0 +1,72 @@
+[site]
+title = "Hanwen Cui"
+description = "Academic homepage of Hanwen Cui, an undergraduate in Telecommunications Engineering with Management at BUPT."
+favicon = "/favicon.svg"
+last_updated = "December 15, 2026"
+
+[author]
+name = "Hanwen Cui"
+title = "Undergraduate Student"
+institution = "Beijing University of Posts and Telecommunications"
+avatar = "/profile.png"
+
+[social]
+email = "hanwencui06@gmail.com"
+location = "Beijing, China"
+google_scholar = "https://scholar.google.com/citations?hl=en&user=boEHcV0AAAAJ"
+github = "https://github.com/cuihuaji010"
+linkedin = "https://www.linkedin.com/in/%E7%80%9A%E6%96%87-%E5%B4%94-700699398/"
+wechat = "1351103856"
+
+[features]
+enable_likes = true
+enable_one_page_mode = true
+
+[i18n]
+enabled = true
+locales = ["en", "zh"]
+default_locale = "en"
+mode = "fixed"
+fixed_locale = "en"
+persist = true
+switcher = true
+
+[i18n.labels]
+en = "English"
+zh = "中文"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications/"
+
+[[navigation]]
+title = "Education"
+type = "page"
+target = "education"
+href = "/education/"
+
+[[navigation]]
+title = "Experience"
+type = "page"
+target = "experience"
+href = "/experience/"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards/"
+
+[[navigation]]
+title = "Life"
+type = "page"
+target = "life"
+href = "/life/"

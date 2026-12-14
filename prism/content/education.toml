@@ -1,0 +1,16 @@
+type = "card"
+title = "Education"
+
+[[items]]
+title = "Beijing University of Posts and Telecommunications"
+level = "Ph.D."
+subtitle = "Computer Science and Technology - GAMMA Lab"
+date = "2027–2032"
+image = "/bupt-logo.svg"
+
+[[items]]
+title = "Beijing University of Posts and Telecommunications"
+level = "Bachelor's"
+subtitle = "Telecommunications Engineering with Management"
+date = "Sep 2023 – Jul 2027"
+image = "/bupt-logo.svg"

@@ -1,0 +1,16 @@
+type = "card"
+title = "教育经历"
+
+[[items]]
+title = "北京邮电大学"
+level = "博士"
+subtitle = "计算机科学与技术 - GAMMA LAB"
+date = "2027–2032"
+image = "/bupt-logo.svg"
+
+[[items]]
+title = "北京邮电大学"
+level = "本科"
+subtitle = "电信工程及管理"
+date = "2023.09–2027.07"
+image = "/bupt-logo.svg"

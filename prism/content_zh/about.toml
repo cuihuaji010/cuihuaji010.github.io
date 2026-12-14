@@ -1,0 +1,23 @@
+type = "about"
+title = "关于"
+
+[profile]
+research_interests = ["机器学习", "大语言模型", "表格基础模型", "因果推断"]
+
+[[sections]]
+id = "bio"
+type = "markdown"
+source = "bio.md"
+title = "关于"
+
+[[sections]]
+id = "publications"
+type = "publications"
+title = "精选论文"
+filter = "selected"
+
+[[sections]]
+id = "news"
+type = "list"
+title = "动态"
+source = "news.toml"

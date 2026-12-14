@@ -1,0 +1,25 @@
+type = "card"
+title = "Internships"
+
+[[items]]
+id = "industry"
+title = "Kuaishou Technology"
+subtitle = "Machine Learning Algorithm Engineer"
+date = "Dec 2026–Present"
+image = "/kuaishou-logo.png"
+image_source = "https://www.kuaishou.com/official/material-lib"
+
+[[items]]
+id = "research"
+section = "Research Internships"
+title = "AIM3 Lab · Renmin University of China"
+link = "https://www.ruc-aim3.com/"
+image = "/aim3-logo.png"
+date = "Jul 2025 – May 2026"
+content = "Mentor: [Prof. Qin Jin](https://www.jin-qin.com/). Research on reinforcement learning and preference alignment."
+
+[[items]]
+title = "TIME Group · Institute of Computing Technology, CAS"
+link = "https://stay-hungry-time.github.io/"
+date = "Mar 2026 – Sep 2026"
+content = "Mentor: Keping Bi. Research on model knowledge boundaries and multi-agent debate systems."

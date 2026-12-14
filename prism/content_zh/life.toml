@@ -1,0 +1,13 @@
+type = "card"
+title = "生活"
+description = "欢迎关注我的小红书账号。"
+
+[[items]]
+title = "北京美食探索"
+link = "https://www.xiaohongshu.com/user/profile/6019402e0000000001004383"
+image = "/xiaohongshu.svg"
+
+[[items]]
+title = "学术生活体会分享"
+link = "https://www.xiaohongshu.com/user/profile/648464cb000000001c02b375"
+image = "/xiaohongshu.svg"

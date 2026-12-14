@@ -1,0 +1,13 @@
+[[news]]
+date = "2026-12"
+content = "I started my internship at Kuaishou Technology."
+
+[[news]]
+date = "2026-08"
+content = "StoryLens was accepted to EMNLP 2026 Findings."
+url = "https://arxiv.org/abs/2605.28073"
+
+[[news]]
+date = "2026-05"
+content = "StoryLens, my first paper, appeared on arXiv."
+url = "https://arxiv.org/abs/2605.28073"

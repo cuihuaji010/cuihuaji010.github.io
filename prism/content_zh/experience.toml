@@ -1,0 +1,25 @@
+type = "card"
+title = "实习经历"
+
+[[items]]
+id = "industry"
+title = "快手科技"
+subtitle = "机器学习算法工程师"
+date = "2026.12–至今"
+image = "/kuaishou-logo.png"
+image_source = "https://www.kuaishou.com/official/material-lib"
+
+[[items]]
+id = "research"
+section = "科研实习"
+title = "中国人民大学 · AIM3 Lab"
+link = "https://www.ruc-aim3.com/"
+image = "/aim3-logo.png"
+date = "2025.07–2026.05"
+content = "导师：[金琴教授](https://www.jin-qin.com/)。研究方向为强化学习与偏好对齐。"
+
+[[items]]
+title = "中国科学院计算技术研究所 · TIME Group"
+link = "https://stay-hungry-time.github.io/"
+date = "2026.03–2026.09"
+content = "导师：Keping Bi。研究方向为模型知识边界与多智能体辩论系统。"

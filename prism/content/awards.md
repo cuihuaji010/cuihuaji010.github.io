@@ -1,0 +1,5 @@
+- Gold Award, China International College Students' Innovation Competition
+- Outstanding League Member, Outstanding Student, and Outstanding Student Cadre, BUPT
+- Third Prize, National College Students Mathematics Competition
+- Second Prize, BUPT Star of Tomorrow English Speech Competition
+- First-Class Academic Scholarship, BUPT
