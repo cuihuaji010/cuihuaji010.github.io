@@ -4,6 +4,7 @@ const translations = {
     navHome: "Home",
     navEducation: "Education",
     navPublications: "Publications",
+    navIndustry: "Internships",
     navResearch: "Research",
     navNews: "News",
     navAwards: "Awards",
@@ -32,6 +33,10 @@ const translations = {
     paperTitle:
       "StoryLens: Preference-Aligned Story Rewriting via Context-Aware Narrative Enrichment",
     paperAuthors: "Hanwen Cui*, Yuting Mei*, Yuhang Fu, Dingyi Yang, Qin Jin",
+    industryTitle: "💼 Industry Internships",
+    kuaishouCompany: "Kuaishou Technology",
+    kuaishouRole: "Machine Learning Engineer Intern",
+    kuaishouLogoSource: "Kuaishou logo source (kuaishou.com)",
     researchTitle: "🔬 Research Internships",
     researchMentorLabel: "Mentor",
     researchFocusLabel: "Focus",
@@ -67,6 +72,7 @@ const translations = {
     navHome: "主页",
     navEducation: "教育经历",
     navPublications: "论文",
+    navIndustry: "企业实习",
     navResearch: "科研",
     navNews: "动态",
     navAwards: "奖项",
@@ -95,6 +101,10 @@ const translations = {
     paperTitle:
       "StoryLens: Preference-Aligned Story Rewriting via Context-Aware Narrative Enrichment",
     paperAuthors: "Hanwen Cui*, Yuting Mei*, Yuhang Fu, Dingyi Yang, Qin Jin",
+    industryTitle: "💼 企业实习",
+    kuaishouCompany: "快手科技",
+    kuaishouRole: "机器学习工程师实习生",
+    kuaishouLogoSource: "快手标志来源（kuaishou.com）",
     researchTitle: "🔬 科研实习",
     researchMentorLabel: "导师",
     researchFocusLabel: "研究方向",
@@ -146,6 +156,7 @@ function renderLanguage(lang) {
   document.getElementById("nav-home").textContent = data.navHome;
   document.getElementById("nav-education").textContent = data.navEducation;
   document.getElementById("nav-publications").textContent = data.navPublications;
+  document.getElementById("nav-industry").textContent = data.navIndustry;
   document.getElementById("nav-research").textContent = data.navResearch;
   document.getElementById("nav-news").textContent = data.navNews;
   document.getElementById("nav-awards").textContent = data.navAwards;
@@ -173,6 +184,11 @@ function renderLanguage(lang) {
   document.getElementById("paper-venue").textContent = data.paperVenue;
   document.getElementById("paper-title").textContent = data.paperTitle;
   document.getElementById("paper-authors").textContent = data.paperAuthors;
+
+  document.getElementById("industry-title").textContent = data.industryTitle;
+  document.getElementById("kuaishou-company").textContent = data.kuaishouCompany;
+  document.getElementById("kuaishou-role").textContent = data.kuaishouRole;
+  document.getElementById("kuaishou-logo").alt = data.kuaishouLogoSource;
 
   document.getElementById("research-title").textContent = data.researchTitle;
   document.getElementById("research-mentor-label").textContent = data.researchMentorLabel;

@@ -393,6 +393,31 @@ img {
   line-height: 1.55;
 }
 
+.industry-entry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 860px;
+  padding: 14px 0;
+  border-block: 1px solid var(--line);
+}
+
+.industry-entry__logo {
+  display: grid;
+  place-items: center;
+  flex: 0 0 56px;
+  min-height: 56px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-soft);
+}
+
+.content-block .industry-entry__role {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
 .research-list {
   max-width: 860px;
   border-top: 1px solid var(--line);
