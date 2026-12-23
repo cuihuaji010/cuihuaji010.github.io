@@ -4,10 +4,14 @@ title = "实习经历"
 [[items]]
 id = "industry"
 title = "快手科技"
-subtitle = "机器学习算法工程师"
+role = "机器学习算法工程师"
 date = "2026.12–至今"
 image = "/kuaishou-logo.png"
 image_source = "https://www.kuaishou.com/official/material-lib"
+content = '''
+研究方向：表征学习和因果建模\
+导师：[Zhihan Li](https://scholar.google.com/citations?user=rZUnV4AAAAAJ&hl=en&oi=ao)
+'''
 
 [[items]]
 id = "research"

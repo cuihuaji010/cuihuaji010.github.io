@@ -18,6 +18,7 @@ export interface CardItem {
     id?: string;
     title: string;
     subtitle?: string;
+    role?: string;
     level?: string;
     date?: string;
     content?: string;

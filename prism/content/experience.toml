@@ -4,10 +4,14 @@ title = "Internships"
 [[items]]
 id = "industry"
 title = "Kuaishou Technology"
-subtitle = "Machine Learning Algorithm Engineer"
+role = "Machine Learning Algorithm Engineer"
 date = "Dec 2026–Present"
 image = "/kuaishou-logo.png"
 image_source = "https://www.kuaishou.com/official/material-lib"
+content = '''
+Research focus: representation learning and causal modeling.\
+Mentor: [Zhihan Li](https://scholar.google.com/citations?user=rZUnV4AAAAAJ&hl=en&oi=ao)
+'''
 
 [[items]]
 id = "research"

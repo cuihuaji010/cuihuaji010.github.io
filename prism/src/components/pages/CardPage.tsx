@@ -79,6 +79,7 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                                             ? <a href={item.link} target="_blank" rel="noreferrer" className="hover:underline">{item.title}</a>
                                             : item.title}
                                         {item.level && <span className="font-medium text-neutral-600">{' · '}{item.level}</span>}
+                                        {item.role && <span className="text-sm font-normal text-neutral-600">{' · '}{item.role}</span>}
                                     </h3>
                                     {item.subtitle && (
                                         <p className="mt-1 text-sm text-neutral-600">{item.subtitle}</p>
