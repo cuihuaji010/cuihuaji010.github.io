@@ -121,7 +121,7 @@ const zh: LocaleMessages = {
     googleMap: '谷歌地图',
     send: '发送',
     sendEmail: '发送邮件',
-    researchInterests: '研究兴趣',
+    researchInterests: 'Research Interests',
     like: '点赞',
     liked: '已点赞',
     thanks: '感谢支持！',

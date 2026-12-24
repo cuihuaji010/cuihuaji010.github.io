@@ -1,9 +1,6 @@
 type = "about"
 title = "关于"
 
-[profile]
-research_interests = ["机器学习", "大语言模型", "表格基础模型", "因果推断"]
-
 [[sections]]
 id = "bio"
 type = "markdown"

@@ -2,7 +2,7 @@ type = "about"
 title = "About"
 
 [profile]
-research_interests = ["Machine Learning", "Large Language Models", "Tabular Foundation Models", "Causal Inference"]
+research_interests = ["Machine Learning", "Large Language Models", "Representation Learning", "Causal Inference"]
 
 [[sections]]
 id = "bio"
